@@ -1,12 +1,23 @@
-- 👋 Hi, I’m @ravikumarvelu
-- 👀 I’m interested in eat, code, sleep
-- 🌱 I’m currently learning Devops Open source projects
-- 💞️ I’m looking to collaborate on DevOps based tools
-- 📫 How to reach me mail me ravikumarvelu2000@gmail.com
-- 😄 Pronouns: Ravi
-- ⚡ Fun fact: I am from non computer science background to linux contributor
+# Hi, I'm Ravi 👋
 
-<!---
-ravikumarvelu/ravikumarvelu is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**DevOps enthusiast • Linux contributor • Open-source learner**
+
+I enjoy building reliable systems, automating repetitive work, and learning how software is delivered at scale. I started my journey from a non-computer-science background and am continuously growing through hands-on practice and open-source contributions.
+
+## About me
+
+- Interested in Linux, DevOps, cloud, and infrastructure automation
+- Learning DevOps practices and open-source development
+- Looking to collaborate on DevOps-focused tools and projects
+- Fun fact: every problem is easier to solve when we can automate it
+
+## Tech interests
+
+`Linux` `DevOps` `Open Source` `Automation` `Cloud` `CI/CD`
+
+## Connect
+
+- Email: [ravikumarvelu2000@gmail.com](mailto:ravikumarvelu2000@gmail.com)
+- GitHub: [@ravikumarvelu](https://github.com/ravikumarvelu)
+
+> Always learning. Always building.
